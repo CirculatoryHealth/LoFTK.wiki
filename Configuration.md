@@ -12,7 +12,7 @@ ENSEMBL=/path/to/ensembl-vep
 LOFTEE=/path/to/loftee
 LOFTEE=/path/to/loftee-grch38
 ```
-# Memory & Tim
+# Memory & Time
 Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, for predicting LoF variants/genes we split the analyses per chromosome, which works for us with n = 2,000 samples. You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
 ```bash
 QUEUE_PROB2VCF_CONFIG="05:00:00"
