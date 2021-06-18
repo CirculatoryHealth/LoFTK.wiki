@@ -1,11 +1,11 @@
 # Install LoFTK
 The scripts will work within the context of a certain Linux environment - in this case we have tested LoFTK on CentOS7 with:
 1. Simple Linux Utility for Resource Management (SLURM).
-> To clone `LoFTK` repository for SLURM (default:`master`):
-> `git clone https://github.com/CirculatoryHealth/LoFTK.git`
+  To clone `LoFTK` repository for SLURM (default:`master`):
+  `git clone https://github.com/CirculatoryHealth/LoFTK.git`
 2. Sun Grid Engine (SGE).
-> To clone `LoFTK` repository for SGE:
-> `git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
+  To clone `LoFTK` repository for SGE:
+  `git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
 
 # Requirments 
 * [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
