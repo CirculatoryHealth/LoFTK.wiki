@@ -3,7 +3,10 @@ The scripts will work within the context of a certain Linux environment - in thi
 
 1. Simple Linux Utility for Resource Management (SLURM).
   To clone `LoFTK` repository for SLURM (default:`master`):
-  `git clone https://github.com/CirculatoryHealth/LoFTK.git`
+  ```bash
+  git clone https://github.com/CirculatoryHealth/LoFTK.git
+  ```  
+
 
 2. Sun Grid Engine (SGE).
   To clone `LoFTK` repository for SGE:
