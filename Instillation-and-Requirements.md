@@ -10,7 +10,9 @@ The scripts will work within the context of a certain Linux environment - in thi
 
 2. Sun Grid Engine (SGE).
   To clone `LoFTK` repository for SGE:
-  `git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
+  ```bash
+  git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
+  ```
 
 # Requirments 
 - [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
