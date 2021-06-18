@@ -12,3 +12,33 @@ ENSEMBL=/path/to/ensembl-vep
 LOFTEE=/path/to/loftee
 LOFTEE=/path/to/loftee-grch38
 ```
+# Memory & Tim
+Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, for predicting LoF variants/genes we split the analyses per chromosome, which works for us with n = 2,000 samples. You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
+```bash
+QUEUE_PROB2VCF_CONFIG="01:00:00"
+VMEM_PROB2VCF_CONFIG="8G"
+## LoF annotation (VEP, LOFTEE).
+QUEUE_ANNOTATION_CONFIG="00:30:00"
+VMEM_ANNOTATION_CONFIG="60G"
+## Calculation of LoF genes.
+QUEUE_LOF_GENE_CONFIG="00:30:00"
+VMEM_LOF_GENE_CONFIG="60G"
+## Calculation of LoF variants.
+QUEUE_LOF_SNP_CONFIG="00:30:00"
+VMEM_LOF_SNP_CONFIG="90G"
+## Statistical output
+QUEUE_STAT_DESC_CONFIG="00:20:00"
+VMEM_STAT_DESC_CONFIG="40G
+```
+# Notifications
+You can be notified when (sub)-analytical steps are beginning or ending, or worse, are aborted. You can set this as follows:
+```bash
+# 'BEGIN' Mail is sent at the beginning of the job;
+# 'END' Mail is sent at the end of the job;
+# 'FAIL' Mail is sent when the job is aborted or rescheduled.
+# 'REQUEUE' Mail is sent when the job is suspended;
+# 'ALL' equivalent to BEGIN, END, FAIL, REQUEUE, and STAGE_OUT;
+# 'NONE' No mail is sent.
+YOUREMAIL="your_email"
+MAILSETTINGS="END,FAIL"
+```
