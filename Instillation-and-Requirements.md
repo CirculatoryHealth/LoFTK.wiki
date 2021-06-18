@@ -15,11 +15,11 @@ The scripts will work within the context of a certain Linux environment - in thi
   ```
 
 # Requirments 
-- [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
+##  [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
 
-- `Bash`
+## `Bash`
 
-- [Ensembl Variant Effect Predictor (VEP)](https://github.com/Ensembl/ensembl-vep) 
+## [Ensembl Variant Effect Predictor (VEP)](https://github.com/Ensembl/ensembl-vep) 
 See [documentation](http://www.ensembl.org/info/docs/tools/vep/script/vep_download.html) for full installation instructions.
 
   - Additional CPAN modules 
@@ -27,7 +27,8 @@ See [documentation](http://www.ensembl.org/info/docs/tools/vep/script/vep_downlo
     - [DBD::mysql](http://search.cpan.org/~michielb/DBD-mysql/lib/DBD/mysql.pm) - required for database access (`--database` or `--cache` without `--offline`)
     - [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
 
-- `LOFTEE`
+
+## `LOFTEE`
 We recommend you to download `LOFTEE` that corresponded to your data Genome assembly (GRCh37 or GRCh38)
   1. [`LOFTEE`](https://github.com/konradjk/loftee) for GRCh37
   The following files are required to be downloaded. 
@@ -40,4 +41,4 @@ We recommend you to download `LOFTEE` that corresponded to your data Genome asse
     - Ancestral sequence
     - PhyloCSF database
 
-- [`samtools`](https://github.com/samtools/samtools) (must be on path)
+## [`samtools`](https://github.com/samtools/samtools) (must be on path)
