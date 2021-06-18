@@ -28,6 +28,7 @@ We recommend you to download `LOFTEE` that corresponded to your data Genome asse
   The following files are required to be downloaded. 
     - Ancestral sequence (human_ancestor.fa[.gz|.rz])
     - PhyloCSF database (phylocsf.sql) for conservation filters
+
   2. [`LOFTEE`](https://github.com/konradjk/loftee/tree/grch38) for GRCh38
   The following files are required to be downloaded.
     - GERP scores bigwig
