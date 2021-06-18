@@ -1,32 +1,37 @@
 # Install LoFTK
 The scripts will work within the context of a certain Linux environment - in this case we have tested LoFTK on CentOS7 with:
+
 1. Simple Linux Utility for Resource Management (SLURM).
   To clone `LoFTK` repository for SLURM (default:`master`):
   `git clone https://github.com/CirculatoryHealth/LoFTK.git`
+
 2. Sun Grid Engine (SGE).
   To clone `LoFTK` repository for SGE:
   `git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
 
 # Requirments 
-* [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
+- [`Perl` >= 5.10.1`](https://www.perl.org/get.html)
 
-* `Bash`
+- `Bash`
 
-* [Ensembl Variant Effect Predictor (VEP)](https://github.com/Ensembl/ensembl-vep) 
+- [Ensembl Variant Effect Predictor (VEP)](https://github.com/Ensembl/ensembl-vep) 
 See [documentation](http://www.ensembl.org/info/docs/tools/vep/script/vep_download.html) for full installation instructions.
-> * Additional CPAN modules 
-> The following modules are required to use `VEP` along with `LOFTEE`. 
-> > * [DBD::mysql](http://search.cpan.org/~michielb/DBD-mysql/lib/DBD/mysql.pm) - required for database access (`--database` or `--cache` without `--offline`)
-> > * [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
 
-* `LOFTEE`
+  - Additional CPAN modules 
+  The following modules are required to use `VEP` along with `LOFTEE`. 
+    - [DBD::mysql](http://search.cpan.org/~michielb/DBD-mysql/lib/DBD/mysql.pm) - required for database access (`--database` or `--cache` without `--offline`)
+    - [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
+
+- `LOFTEE`
 We recommend you to download `LOFTEE` that corresponded to your data Genome assembly (GRCh37 or GRCh38)
-> * [`LOFTEE`](https://github.com/konradjk/loftee) for GRCh37
-> The following files are required to be downloaded. 
-  - Ancestral sequence (human_ancestor.fa[.gz|.rz])
-  - PhyloCSF database (phylocsf.sql) for conservation filters
-- [`LOFTEE`](https://github.com/konradjk/loftee/tree/grch38) for GRCh38
-  - GERP scores bigwig
-  - Ancestral sequence
-  - PhyloCSF database
+  1. [`LOFTEE`](https://github.com/konradjk/loftee) for GRCh37
+  The following files are required to be downloaded. 
+    - Ancestral sequence (human_ancestor.fa[.gz|.rz])
+    - PhyloCSF database (phylocsf.sql) for conservation filters
+  2. [`LOFTEE`](https://github.com/konradjk/loftee/tree/grch38) for GRCh38
+  The following files are required to be downloaded.
+    - GERP scores bigwig
+    - Ancestral sequence
+    - PhyloCSF database
+
 - [`samtools`](https://github.com/samtools/samtools) (must be on path)
