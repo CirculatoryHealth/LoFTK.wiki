@@ -1,0 +1,1 @@
+In this example, we will explain how to use `LoFTK` to predict LoF variants and genes from imputed demo data. The example files demo_chr20_phased_imputed.vcf.gz, demo_chr21_phased_imputed.vcf.gz and demo_chr22_phased_imputed.vcf.gz can be downloaded [here] (https://github.com/CirculatoryHealth/LoFTK/tree/master/example). 
