@@ -2,14 +2,14 @@
 The scripts will work within the context of a certain Linux environment - in this case we have tested LoFTK on CentOS7 with:
 
 1. Simple Linux Utility for Resource Management (SLURM).
-  To clone `LoFTK` repository for SLURM (default:`master`):
+  To clone [`LoFTK` repository for SLURM](https://github.com/CirculatoryHealth/LoFTK/tree/LoFTK_SLURM) (default:[`master`](https://github.com/CirculatoryHealth/LoFTK/tree/master)):
   ```bash
   git clone https://github.com/CirculatoryHealth/LoFTK.git
   ```  
 
 
 2. Sun Grid Engine (SGE).
-  To clone `LoFTK` repository for SGE:
+  To clone [`LoFTK` repository for SGE](https://github.com/CirculatoryHealth/LoFTK/tree/LoFTK_SGE):
   ```bash
   git clone -b LoFTK_SGE https://github.com/CirculatoryHealth/LoFTK.git`
   ```
