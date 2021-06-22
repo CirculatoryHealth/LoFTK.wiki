@@ -29,18 +29,18 @@ The scripts will work within the context of a certain Linux environment - in thi
       - [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
 
 
-- #### `LOFTEE`
+- #### [LOFTEE](https://github.com/konradjk/loftee)
 We recommend you to download `LOFTEE` that corresponded to your data Genome assembly (GRCh37 or GRCh38)
   1. [`LOFTEE`](https://github.com/konradjk/loftee) for GRCh37
-  The following files are required to be downloaded. 
-    - Ancestral sequence (human_ancestor.fa[.gz|.rz])
-    - PhyloCSF database (phylocsf.sql) for conservation filters
+     The following files are required to be downloaded. 
+       - Ancestral sequence (human_ancestor.fa[.gz|.rz])
+       - PhyloCSF database (phylocsf.sql) for conservation filters
 
   2. [`LOFTEE`](https://github.com/konradjk/loftee/tree/grch38) for GRCh38
-  The following files are required to be downloaded.
-    - GERP scores bigwig
-    - Ancestral sequence
-    - PhyloCSF database
+     The following files are required to be downloaded.
+       - GERP scores bigwig
+       - Ancestral sequence
+       - PhyloCSF database
 
 - #### [`samtools`](https://github.com/samtools/samtools) (must be on path)
 
