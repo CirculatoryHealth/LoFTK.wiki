@@ -43,3 +43,9 @@ We recommend you to download `LOFTEE` that corresponded to your data Genome asse
        - PhyloCSF database [`(loftee.sql.gz)`](https://github.com/konradjk/loftee/tree/grch38#:~:text=checked%20and%20filtered.-,conservation_file,-Location%20of%20file)
 
 - #### [`samtools`](https://github.com/samtools/samtools) (must be on path)
+To export the path of `samtools` to your shell PATH, you need to execute the following command:
+```bash
+$ export PATH=/directory_to_your_samtools/:$PATH
+```
+or you can insert the command above in your `.bash_profile` or `.bashrc` in you home directory.
+
