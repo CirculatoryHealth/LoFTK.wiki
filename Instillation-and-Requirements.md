@@ -24,9 +24,9 @@ The scripts will work within the context of a certain Linux environment - in thi
 
   - Additional CPAN modules 
 
-  The following modules are required to use `VEP` along with `LOFTEE`. 
-    - [DBD::mysql](http://search.cpan.org/~michielb/DBD-mysql/lib/DBD/mysql.pm) - required for database access (`--database` or `--cache` without `--offline`)
-    - [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
+    The following modules are required to use `VEP` along with `LOFTEE`. 
+      - [DBD::mysql](http://search.cpan.org/~michielb/DBD-mysql/lib/DBD/mysql.pm) - required for database access (`--database` or `--cache` without `--offline`)
+      - [Bio::DB::BigFile](http://search.cpan.org/~lds/Bio-BigFile-1.07/lib/Bio/DB/BigFile.pm) - required for reading custom annotation data from BigWig files
 
 
 - #### `LOFTEE`
