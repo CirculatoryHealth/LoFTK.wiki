@@ -108,18 +108,18 @@ PROJECTNAME="progect_name"
 
 ### Analysis specifics
 there are some specific settings that depend on the type of analysis you will run:
-- Data type 
-  - Here you must choose the type of your input data from one of these in `DATA_TYPE`; *genotype*, *exome* and *genome*
-- Input file format
+- Data type   
+  - Here you must choose the type of your input data from one of these in `DATA_TYPE`; **genotype**, **exome** and **genome**
+- Input file format  
   Only 2 file formats are accepted to run **LoFTK**:
-    - IMPUTE2 output format
-    There are 4 files needed to be in the same directory with the following extensions; `.haps.gz`, `.allele_probs.gz`, `.info` and `.sample`. More information about this can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options). 
+    - IMPUTE2 output format  
+    There are 4 files needed to be in the same directory with the following extensions; `.haps.gz`, `.allele_probs.gz`, `.info` and `.sample`. More information about this can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
     :exclamation: If you set `FILE_FORMAT` to *IMPUTE2*, please set the INFO score cutoff (`INFO`) and Probability cutoff (`PROB`).
-    - VCF
+    - VCF  
     :heavy_exclamation_mark: If you set FILE_FORMAT to VCF, do your input data have been phased? Answer with `yes` or `no`
-- Select the assembly version: 
-  **LoFTK** supports both *Homo sapiens* (human) genome assembly `GRCh37`(hg19) and `GRCh38`. you have to choose one of them. 
-- Set chromosomes range
+- Select the assembly version   
+  **LoFTK** supports both *Homo sapiens* (human) genome assembly **GRCh37** and **GRCh38**. you have to choose one of them. 
+- Set chromosomes range   
   We highly recommend splitting data per chromosome or even chunks per chromosome. But here, you need to set the range of chromosomes. for instance, analyzing chromosome 1 to 14, set `CHROMOSOMES="$(seq 1 22)"`, while if you need to analyze specific chromosomes (not in range), such as chr 1, 4, 7 and 22, set `CHROMOSOMES="1 4 7 22"`.
 
 ```
