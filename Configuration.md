@@ -120,7 +120,7 @@ There are some specific settings that depend on the type of analysis you will ru
 
     - VCF  
 
-    :heavy_exclamation_mark: If you set FILE_FORMAT to VCF, do your input data have been phased? Answer with `yes` or `no`
+    :heavy_exclamation_mark: If you set `FILE_FORMAT` to VCF, do your input data have been phased? Answer with `yes` or `no`
 
 - Select the assembly version   
   **LoFTK** supports both *Homo sapiens* (human) genome assembly **GRCh37** and **GRCh38**. you have to choose one of them. 
