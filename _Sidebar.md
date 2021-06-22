@@ -1,3 +1,4 @@
+*  [Home](https://github.com/CirculatoryHealth/LoFTK/wiki)
 *  [Instillation and Requirements](https://github.com/CirculatoryHealth/LoFTK/wiki/Instillation-and-Requirements)
 *  [Configuration](https://github.com/CirculatoryHealth/LoFTK/wiki/Configuration)
 *  [Input files](https://github.com/CirculatoryHealth/LoFTK/wiki/Input-files)
