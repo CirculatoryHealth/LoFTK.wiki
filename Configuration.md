@@ -13,7 +13,7 @@ ENSEMBL=/path/to/ensembl-vep
 LOFTEE=/path/to/loftee
 ```
 ## Memory & Time
-Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, for predicting LoF variants/genes we split the analyses per chromosome, which works for us with n = 2,000 samples. You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
+Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, we predicted LoF variants/genes by splitting the analyses per chromosome, which works for us with ~2,000 samples and . You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
 ```
 ## Convert allele probes files (IMPUTE2 output) to VCF.
 QUEUE_PROB2VCF_CONFIG="05:00:00"
@@ -109,25 +109,32 @@ PROJECTNAME="progect_name"
 ### Analysis specifics
 there are some specific settings that depend on the type of analysis you will run:
 - Data type 
+  - Here you must choose the type of your input data from one of these in `DATA_TYPE`; *genotype*, *exome* and *genome*
 - Input file format
-  - If you set FILE_FORMAT to IMPUTE2, please set the INFO score cutoff and Probability cutoff
-  - If you set FILE_FORMAT to VCF, is the data phased? [yes/no]
-- Select the assembly version
+  Only 2 file formats are accepted to run **LoFTK**:
+    - IMPUTE2 output format
+    There are 4 files needed to be in the same directory with the following extensions; `.haps.gz`, `.allele_probs.gz`, `.info` and `.sample`. More information about this can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options). 
+    :exclamation: If you set `FILE_FORMAT` to *IMPUTE2*, please set the INFO score cutoff (`INFO`) and Probability cutoff (`PROB`).
+    - VCF
+    :heavy_exclamation_mark: If you set FILE_FORMAT to VCF, do your input data have been phased? Answer with `yes` or `no`
+- Select the assembly version: 
+  **LoFTK** supports both *Homo sapiens* (human) genome assembly `GRCh37`(hg19) and `GRCh38`. you have to choose one of them. 
 - Set chromosomes range
+  We highly recommend splitting data per chromosome or even chunks per chromosome. But here, you need to set the range of chromosomes. for instance, analyzing chromosome 1 to 14, set `CHROMOSOMES="$(seq 1 22)"`, while if you need to analyze specific chromosomes (not in range), such as chr 1, 4, 7 and 22, set `CHROMOSOMES="1 4 7 22"`.
 
 ```
 # REQUIRED: Set data type and input file format:
-# Set data type, choose one of these options [genotype/exome]
+# Set data type, choose one of these options [genotype/exome/genome]
 DATA_TYPE="genotype"
 
 # Set input file format, choose one of these options [IMPUTE2/VCF] # IMPUTE2 must includes required files (hap|allele_probe|info|sample)
 FILE_FORMAT="VCF"
 
-# IF you set FILE_FORMAT to IMPUTE2, please set the INFO score cutoff and Probability cutoff
+# IF you set FILE_FORMAT to IMPUTE2, please set the INFO score cutoff (default: 0.4) and Probability cutoff (default: 0.05)
 INFO=0.8
-PROB=0.05	# e.g. 0.05 (round 0.05 down to 0 and 0.95 up to 1, in between will be set as missing) #@#
+PROB=0.05	
 
-# If you set FILE_FORMAT to VCF, is the data phased? [yes/no]
+# If you set FILE_FORMAT to VCF, do your input data have been phased? [yes/no]
 PHASE_STATUS="yes"
 
 # REQUIRED: Select the assembly version, choose one of these options [GRCh37/GRCh38]
