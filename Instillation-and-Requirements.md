@@ -43,5 +43,3 @@ We recommend you to download `LOFTEE` that corresponded to your data Genome asse
        - PhyloCSF database
 
 - #### [`samtools`](https://github.com/samtools/samtools) (must be on path)
-
-- #### Input files 
