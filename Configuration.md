@@ -115,10 +115,11 @@ There are some specific settings that depend on the type of analysis you will ru
 - Input file format  
   Only 2 file formats are accepted to run **LoFTK**:
     - IMPUTE2 output format  
-    There are 4 files needed to be in the same directory with the following extensions; `.haps.gz`, `.allele_probs.gz`, `.info` and `.sample`. More information about this can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
+  
     :exclamation: If you set `FILE_FORMAT` to *IMPUTE2*, please set the INFO score cutoff (`INFO`) and Probability cutoff (`PROB`).
 
     - VCF  
+
     :heavy_exclamation_mark: If you set FILE_FORMAT to VCF, do your input data have been phased? Answer with `yes` or `no`
 
 - Select the assembly version   
