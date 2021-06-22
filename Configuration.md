@@ -110,8 +110,8 @@ PROJECTNAME="progect_name"
 there are some specific settings that depend on the type of analysis you will run:
 - Data type 
 - Input file format
--- IF you set FILE_FORMAT to IMPUTE2, please set the INFO score cutoff and Probability cutoff
--- If you set FILE_FORMAT to VCF, is the data phased? [yes/no]
+  - If you set FILE_FORMAT to IMPUTE2, please set the INFO score cutoff and Probability cutoff
+  - If you set FILE_FORMAT to VCF, is the data phased? [yes/no]
 - Select the assembly version
 - Set chromosomes range
 
