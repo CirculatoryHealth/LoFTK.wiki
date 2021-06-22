@@ -31,7 +31,9 @@ VMEM_STAT_DESC_CONFIG="90G
 ```
 # Notifications
 You can be notified when (sub)-analytical steps are beginning or ending, or worse, are aborted. You can set this as follows:
-```bash
+```
+# REQUIRED: mailing settings
+# you're e-mail address; you'll get an email when the job has ended or when it was aborted
 # 'BEGIN' Mail is sent at the beginning of the job;
 # 'END' Mail is sent at the end of the job;
 # 'FAIL' Mail is sent when the job is aborted or rescheduled.
