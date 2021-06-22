@@ -1,0 +1,1 @@
+**LoFTK** works in parallel to predict LoF *variants* (heterozygote and homozygote) and calculate LoF *genes*  (1-copy and 2-copy losses).
