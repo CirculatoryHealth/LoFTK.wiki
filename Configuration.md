@@ -13,7 +13,7 @@ ENSEMBL=/path/to/ensembl-vep
 LOFTEE=/path/to/loftee
 ```
 ## Memory & Time
-Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, we predicted LoF variants/genes by splitting the analyses per chromosome, which works for us with ~2,000 samples and . You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
+Since we are using the SLURM system we need to provide memory and time settings for various steps in the process. For instance, we predicted LoF variants/genes by splitting the analyses per chromosome, which works for us with approximately 2,000 samples and 61,085,699 SNPs (imputed data). You will probably have to edit this, if your sample is larger. In our case the time and memory for the analysis of one chromosome is as follows:
 ```
 ## Convert allele probes files (IMPUTE2 output) to VCF.
 QUEUE_PROB2VCF_CONFIG="05:00:00"
