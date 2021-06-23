@@ -3,5 +3,9 @@
   Most important thing is to check genotypes `GT` exist in the VCF file, as shown below: 
   ![](https://github.com/CirculatoryHealth/LoFTK/blob/master/docs/images/VCF_GT.png)
 
+
+  :exclamation: We provide VCF files as example data for chr 20, 21 and 22 [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_VCF)
+
   2. IMPUTE2 output format.
-  There are 4 files needed to be in the same directory with the following extensions; `.allele_probs.gz`, `.haps.gz`, `.info` and `.sample`. More information about this can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
+  There are 4 files needed to be in the same directory with the following extensions; `.allele_probs.gz`, `.haps.gz`, `.info` and `.sample`, see example data [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_IMPUTE2). 
+  More information about these files can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
