@@ -5,7 +5,7 @@
 
 
   :exclamation: We provide VCF files as example data for chr 20, 21 and 22 [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_VCF)
-
+##
   **2. IMPUTE2 output format**   
   There are 4 files needed to be in the same directory with the following extensions; `.allele_probs.gz`, `.haps.gz`, `.info` and `.sample`, see example data [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_IMPUTE2).  
 
