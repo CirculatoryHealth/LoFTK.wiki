@@ -1,5 +1,5 @@
 **`LoFTK`** can analyze data from both genotyped and sequenced genomes. Two common file formats are permitted as inputs:
-  1. Variant Call Format [(VCF)](https://samtools.github.io/hts-specs/VCFv4.2.pdf). 
+  1. Variant Call Format [(VCF)](https://samtools.github.io/hts-specs/VCFv4.2.pdf).  
   Most important thing is to check genotypes `GT` exist in the VCF file, as shown below: 
   ![](https://github.com/CirculatoryHealth/LoFTK/blob/master/docs/images/VCF_GT.png)
 
