@@ -15,12 +15,12 @@
 
    :bulb: _**gene.lof**_ and _**gene.counts**_ file have the same header where the first 7 columns are described in the below [table]() and the others are individual IDs. 
 
-<center>
-| Left-aligned | Center-aligned | Right-aligned |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
-</center>
+
+| Left-aligned | Center-aligned |
+| :---         | :---           |
+| git status   | git status     |
+| git diff     | git diff       |
+
 
 
 ##
