@@ -1,5 +1,5 @@
 # Introduction
-**LoFTK** starts to predict LoF variants using VEP along with LOFTEE. Next, LoFTK works in parallel to calculate LoF *variants* (heterozygote and homozygote) and LoF *genes*  (1-copy and 2-copy losses). Finally, a report of descriptive analysis will be created.
+**LoFTK** starts to predict LoF variants using [VEP](https://github.com/Ensembl/ensembl-vep) along with [LOFTEE](https://github.com/konradjk/loftee). Next, LoFTK works in parallel to calculate LoF *variants* (heterozygote and homozygote) and LoF *genes*  (1-copy and 2-copy losses). Finally, a report of descriptive analysis will be created.
 
 * To run any analysis, you need to set up the configuration file, `LoF.config`. Below I will take you through the setup of the configuration file and break it down for you.
 * You can use the #-sign to comment out lines in the configuration file, these will not be read by the bash-based scripts.
