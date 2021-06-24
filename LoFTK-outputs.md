@@ -39,7 +39,7 @@
 | :---                          | :---           |
 | SNP_ID                        | SNP identifier     |
 | Allele                        | Alternative allele       |
-| Consequence                   | Consequence annotations from Ensembl VEP       |
+| Consequence                   | Consequence type of this variant       |
 | gene_ID                       | Ensembl gene ID       |
 | gene_symbol                   | Gene Symbol       |
 | heterozygous_LoF_frequency    | Frequency of heterozygous LoF variants in population       |
@@ -48,7 +48,7 @@
 | homozygous_LoF_carriers       | Number of individuals carrying homozygous LoF variants       |
 
 ## 
-- [[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
+- ![[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
 
 
 
