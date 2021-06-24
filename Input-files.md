@@ -18,4 +18,4 @@
 
 See example data [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_IMPUTE2).  
 
-*More information about IMPUTE2 output files can be found in this ++[link](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options)++*.
+_More information about IMPUTE2 output files can be found in this **[link](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options)**_.
