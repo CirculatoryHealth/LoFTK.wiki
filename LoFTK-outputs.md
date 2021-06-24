@@ -4,7 +4,7 @@
 - [input_file_name]_**.vcf.vep.vcf.gz**_
 ### LoF genes outputs  
 - [project_name]_**_gene.lof**_
-- [project_name]_**g_ene.counts**_
+- [project_name]_**_gene.counts**_
 
 ##
 ### LoF variants outputs   
