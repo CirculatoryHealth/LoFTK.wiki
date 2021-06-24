@@ -1,7 +1,7 @@
 **LoFTK** works in parallel to predict LoF *variants* (heterozygote and homozygote) and calculate LoF *genes*  (1-copy and 2-copy losses). The outputs of LoFTK composed of 4 parts: 
 
 ### Annotation of LoF variants using VEP and LOFTEE
-- _**.vcf.vep.vcf.gz**_
+- [input_file_name]_**.vcf.vep.vcf.gz**_
 ### LoF genes outputs  
 - [project_name]_gene.lof
 - [project_name]_gene.counts
