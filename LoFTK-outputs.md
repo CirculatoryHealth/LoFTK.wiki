@@ -15,6 +15,13 @@
 
    :bulb: _**gene.lof**_ and _**gene.counts**_ file have the same header where the first 7 columns are described in the below [table]() and the others are individual IDs. 
 
+                                 | Left-aligned | Center-aligned | Right-aligned |
+                                 | :---         |     :---:      |          ---: |
+                                 | git status   | git status     | git status    |
+                                 | git diff     | git diff       | git diff      |
+
+
+
 ##
 ### LoF variants outputs   
 - [[project_name]_**_snp.lof**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_snp.lof): shows predicted LoF variants as rows and thier strings for individuals.
