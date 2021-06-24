@@ -51,12 +51,15 @@
 ## 
 - [[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
 
+
+
+
 Normal Text
 
 <p align="center">
-  <| Header                        | Description |>
-  <| :---                          | :---           |>
-  <| SNP_ID                        | SNP identifier     |>
+  <b>| Header                        | Description |</b><br>
+  <b>| :---                          | :---           |</b><br>
+  <b>| SNP_ID                        | SNP identifier     |</b><br>
 
   <b>Some Links:</b><br>
   <a href="#">Link 1</a> |
