@@ -18,8 +18,8 @@
 
 | Header                             | Description     |
 | :---                               | :---           |
-| _gene_ID_                            | Ensembl gene ID    |
-| _gene_symbol_                        | Gene Symbol        |
+| gene_ID                            | Ensembl gene ID    |
+| gene_symbol                        | Gene Symbol        |
 | single_copy_LoF_frequency          | Frequency of 1-copy LoF genes (caused by heterozygous LoF variants) in population  |
 | two_copy_LoF_frequency             | Frequency of 2-copy LoF genes (caused by homozygous or compound heterozygous LoF variants) in population       |
 | heterozygous_carriers              | Number of individuals carrying heterozygous LoF variants       |
@@ -35,17 +35,17 @@
 
    :bulb: _**snp.lof**_ and _**snp.counts**_ file have the same header where the first 9 columns are described in the below [table]() and the others are individual IDs. 
 
-| Header       | Description |
-| :---         | :---           |
-| git status   | git status     |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
-| git diff     | git diff       |
+| Header                        | Description |
+| :---                          | :---           |
+| SNP_ID                        | SNP identifier     |
+| Allele                        | Alternative allele       |
+| Consequence                   | Consequence annotations from Ensembl VEP       |
+| gene_ID                       | Ensembl gene ID       |
+| gene_symbol                   | Gene Symbol       |
+| heterozygous_LoF_frequency    | Frequency of heterozygous LoF variants in population       |
+| homozygous_LoF_frequency      | Frequency of homozygous LoF variants in population       |
+| heterozygous_LoF_carriers     | Number of individuals carrying heterozygous LoF variants       |
+| homozygous_LoF_carriers       | Number of individuals carrying homozygous LoF variants       |
 
 ## 
 - [[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
