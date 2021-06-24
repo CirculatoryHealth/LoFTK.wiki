@@ -4,8 +4,11 @@
 
 The outputs of LoFTK composed of 4 parts: 
 
+:information_source: _**Click on any output file to view its structure.**_ 
+
 ### Annotation of LoF variants using VEP and LOFTEE
-- [input_file_name]_**.vcf.vep.vcf.gz**_: This is a VCF file that created by VEP and contains annotated LoF variants. 
+- [[input_file_name]_**.vcf.vep.vcf.gz**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/content_unzip_files/demo_chr22_phased_imputed.vcf.vep.vcf): This is a VCF file that created by VEP and contains annotated LoF variants.  
+
 ### LoF genes outputs  
 - [project_name]_**_gene.lof**_
 - [project_name]_**_gene.counts**_
