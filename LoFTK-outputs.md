@@ -35,6 +35,7 @@
 
    :bulb: _**snp.lof**_ and _**snp.counts**_ file have the same header where the first 9 columns are described in the below [table]() and the others are individual IDs. 
 
+<p align="center">
 | Header                        | Description |
 | :---                          | :---           |
 | SNP_ID                        | SNP identifier     |
@@ -53,6 +54,10 @@
 Normal Text
 
 <p align="center">
+  <| Header                        | Description |>
+  <| :---                          | :---           |>
+  <| SNP_ID                        | SNP identifier     |>
+
   <b>Some Links:</b><br>
   <a href="#">Link 1</a> |
   <a href="#">Link 2</a> |
