@@ -3,7 +3,7 @@
 - [project_name]_**_LoF_output**_: where the calculation of LoF genes and variant is processed.   
 ##
 
-#### The outputs of LoFTK comprises 4 parts:
+**The outputs of LoFTK comprises 4 parts:**
 :information_source: _**Click on any output file to view its structure.**_ 
 
 ### Annotation of LoF variants using VEP and LOFTEE
