@@ -13,7 +13,7 @@
 - [[project_name]_**_gene.lof**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_gene.lof): shows predicted LoF genes as rows, and LoF variants strings for individuals. 
 - [[project_name]_**_gene.counts**_](https://github.com/CirculatoryHealth/LoFTK/blob/master/data/outputs/Test_VCF_gene.counts): similar to gene.lof file but with replacing strings to 0, 1 or 2 for not carrying, 1-copy loss or 2-copy loss of LoF genes, respectively. 
 
-   :bulb: _gene.lof_ and _gene.lof_ file have the same header 
+   :bulb: _gene.lof_ and _gene.counts_ file have the same header where the first 7 columns are described in the below [table]() and the others are individual IDs. 
 
 ##
 ### LoF variants outputs   
@@ -21,7 +21,8 @@
 - [[project_name]_**_snp.counts**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_snp.counts): similar to snp.lof file but with replacing strings to 0, 1 or 2 for not carrying, 1-copy loss or 2-copy loss of LoF variants, respectively. 
 - [[project_name]_**_gene.lof.snps**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_gene.lof.snps): list LoF variants their frequencies from highest to lowest. 
 
-   :bulb: _gene.lof_ and _gene.lof_ file have the same header 
+   :bulb: _snp.lof_ and _snp.counts_ file have the same header where the first 9 columns are described in the below [table]() and the others are individual IDs. 
+
 
 ## 
 - [[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
