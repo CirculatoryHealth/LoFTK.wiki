@@ -4,13 +4,13 @@
 - [input_file_name]_**.vcf.vep.vcf.gz**_
 ### LoF genes outputs  
 - [project_name]_**_gene.lof**_
-- [project_name]_**gene.counts_**
+- [project_name]_**g_ene.counts**_
 
 ##
 ### LoF variants outputs   
-- [project_name]_**snp.lof_**
-- [project_name]_**snp.counts_**
-- [project_name]_**gene.lof.snps_**
+- [project_name]_**_snp.lof**_
+- [project_name]_**_snp.counts**_
+- [project_name]_**_gene.lof.snps**_
 
 ## 
-- [project_name]_**output.info_**
+- [project_name]_**_output.info**_
