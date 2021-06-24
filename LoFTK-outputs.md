@@ -3,7 +3,7 @@
 ### Annotation of LoF variants using VEP and LOFTEE
 - [input_file_name]_**.vcf.vep.vcf.gz**_
 ### LoF genes outputs  
-- [project_name]_gene.lof
+- [project_name]__**gene.lof_**
 - [project_name]_gene.counts
 
 ##
