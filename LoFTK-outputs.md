@@ -7,17 +7,17 @@ The outputs of LoFTK composed of 4 parts:
 :information_source: _**Click on any output file to view its structure.**_ 
 
 ### Annotation of LoF variants using VEP and LOFTEE
-- [[input_file_name]_**.vcf.vep.vcf.gz**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/content_unzip_files/demo_chr22_phased_imputed.vcf.vep.vcf): This is a VCF file that created by VEP and contains annotated LoF variants.  
+- [[input_file_name]_**.vcf.vep.vcf.gz**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/content_unzip_files/demo_chr22_phased_imputed.vcf.vep.vcf): VCF file created by VEP along with LOFTEE and contains annotated LoF variants.  
 
 ### LoF genes outputs  
-- [project_name]_**_gene.lof**_
-- [project_name]_**_gene.counts**_
+- [[project_name]_**_gene.lof**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_gene.lof): shows predicted LoF genes as rows, and LoF variants strings for individuals. 
+- [[project_name]_**_gene.counts**_](https://github.com/CirculatoryHealth/LoFTK/blob/master/data/outputs/Test_VCF_gene.counts): similar to gene.lof file but with replacing strings to 0, 1 or 2 for not carrying, 1-copy loss or 2-copy loss of LoF genes, respectively. 
 
 ##
 ### LoF variants outputs   
-- [project_name]_**_snp.lof**_
-- [project_name]_**_snp.counts**_
-- [project_name]_**_gene.lof.snps**_
+- [[project_name]_**_snp.lof**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_snp.lof): shows predicted LoF variants as rows and thier strings for individuals.
+- [[project_name]_**_snp.counts**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_snp.counts): similar to snp.lof file but with replacing strings to 0, 1 or 2 for not carrying, 1-copy loss or 2-copy loss of LoF variants, respectively. 
+- [[project_name]_**_gene.lof.snps**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_gene.lof.snps): list LoF variants their frequencies from highest to lowest. 
 
 ## 
-- [project_name]_**_output.info**_
+- [[project_name]_**_output.info**_](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/outputs/Test_VCF_output.info): contains summary statistics of LoF genes and variants. 
