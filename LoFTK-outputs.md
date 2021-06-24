@@ -18,8 +18,8 @@
 
 | Header                             | Description     |
 | :---                               | :---           |
-| gene_ID                            | Ensembl gene ID    |
-| gene_symbol                        | Gene Symbol        |
+| _gene_ID_                            | Ensembl gene ID    |
+| _gene_symbol_                        | Gene Symbol        |
 | single_copy_LoF_frequency          | Frequency of 1-copy LoF genes (caused by heterozygous LoF variants) in population  |
 | two_copy_LoF_frequency             | Frequency of 2-copy LoF genes (caused by homozygous or compound heterozygous LoF variants) in population       |
 | heterozygous_carriers              | Number of individuals carrying heterozygous LoF variants       |
