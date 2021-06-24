@@ -54,9 +54,11 @@
 
 
 Normal Text
-
-<p align="center">
-  <table>
+table.center {
+  margin-left: auto; 
+  margin-right: auto;
+}
+<table class="center">
   <head>
   <tr>
   <th>foo</th>
@@ -69,7 +71,7 @@ Normal Text
   <td>bim</td>
   </tr>
   </tbody>
-  </table>
-</p>
+</table>
+
 
 Normal text
