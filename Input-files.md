@@ -10,7 +10,7 @@
 ##
   **2. IMPUTE2 output format**   
   There are 4 files needed to be in the same directory with the following extensions: 
-+ (checking on the following files will direct you to an example file) 
+  @@ checking on the following files will direct you to an example file @@
   - `.allele_probs.gz`  
   - `.haps.gz`   
   - `.info`   
