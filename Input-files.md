@@ -14,12 +14,8 @@
   - [`.allele_probs.gz`](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/content_unzip_files/impute2_chr21%3A10-15Mb_allele_probs)  
   - [`.haps.gz`](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/content_unzip_files/impute2_chr21%3A10-15Mb_haps)   
   - [`.info`](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/input_IMPUTE2/impute2_chr21%3A10-15Mb_info)   
-  - [`.sample`](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/input_IMPUTE2/impute2_chr21%3A10-15Mb_samples){:target="_blank"}
+  - [`.sample`](https://raw.githubusercontent.com/CirculatoryHealth/LoFTK/master/data/input_IMPUTE2/impute2_chr21%3A10-15Mb_samples)
 
+See example data [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_IMPUTE2).  
 
-see example data [here](https://github.com/CirculatoryHealth/LoFTK/tree/master/data/input_IMPUTE2).  
-
-
-
-
-  More information about these files can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
+More information about these files can be found [here](https://mathgen.stats.ox.ac.uk/impute/impute_v2.html#output_options).  
