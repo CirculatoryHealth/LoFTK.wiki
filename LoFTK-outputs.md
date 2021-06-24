@@ -1,7 +1,7 @@
 **LoFTK** creates 2 folders where the input data are reside (`ROOTDIR` in LoF.config). 
 
-> - [project_name]_**_Files_for_VCF_LoF**_: where the VEP analysis is executed. 
-> - [project_name]_**_LoF_output**_: where the calculation of LoF genes and variant is processed. 
+  -- [project_name]_**_Files_for_VCF_LoF**_: where the VEP analysis is executed. 
+  -- [project_name]_**_LoF_output**_: where the calculation of LoF genes and variant is processed. 
 
 The outputs of LoFTK composed of 4 parts: 
 
